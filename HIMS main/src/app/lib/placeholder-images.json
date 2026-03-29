@@ -1,0 +1,22 @@
+{
+  "placeholderImages": [
+    {
+      "id": "hero-medical",
+      "description": "Clean modern hospital lobby",
+      "imageUrl": "https://picsum.photos/seed/med1/1200/600",
+      "imageHint": "hospital interior"
+    },
+    {
+      "id": "doctor-profile",
+      "description": "Professional doctor portrait",
+      "imageUrl": "https://picsum.photos/seed/doc1/400/400",
+      "imageHint": "doctor portrait"
+    },
+    {
+      "id": "lab-tech",
+      "description": "Laboratory technician at work",
+      "imageUrl": "https://picsum.photos/seed/lab1/400/300",
+      "imageHint": "medical laboratory"
+    }
+  ]
+}
